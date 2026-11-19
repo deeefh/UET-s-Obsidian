@@ -4,47 +4,24 @@
     "type": "split",
     "children": [
       {
-        "id": "0726d41a7272acd1",
+        "id": "019e8b735366107c",
         "type": "tabs",
         "children": [
           {
-            "id": "bc21b85bc3a271e3",
+            "id": "49c97bdc333e2e17",
             "type": "leaf",
             "state": {
-              "type": "image",
+              "type": "markdown",
               "state": {
-                "file": "UET-selfstudy/Calculus I/Pics/Pasted image 20261112172227.png"
+                "file": "UET-selfstudy/Calculus I/C2.1. Đạo hàm.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "lucide-image",
-              "title": "Pasted image 20261112172227"
-            }
-          },
-          {
-            "id": "6a63b9b600209769",
-            "type": "leaf",
-            "state": {
-              "type": "image",
-              "state": {
-                "file": "UET-selfstudy/Calculus I/Pics/Pasted image 20261112174334.png"
-              },
-              "icon": "lucide-image",
-              "title": "Pasted image 20261112174334"
-            }
-          },
-          {
-            "id": "3d2e49132eb0306a",
-            "type": "leaf",
-            "state": {
-              "type": "image",
-              "state": {
-                "file": "Pasted image 20261113002546.png"
-              },
-              "icon": "lucide-image",
-              "title": "Pasted image 20261113002546"
+              "icon": "lucide-file",
+              "title": "C2.1. Đạo hàm"
             }
           }
-        ],
-        "currentTab": 2
+        ]
       }
     ],
     "direction": "vertical"
@@ -213,33 +190,38 @@
       "notepages:New notebook": false
     }
   },
-  "active": "3d2e49132eb0306a",
+  "active": "49c97bdc333e2e17",
   "lastOpenFiles": [
-    "1. Lý thuyết số.md",
+    "UET-selfstudy/Calculus I/C1.3. Vô cùng bé, vô cùng lớn.md",
+    "UET-selfstudy/Calculus I/C1.1. Hàm số một biến và C1.2. dãy số.md",
+    "UET-selfstudy/Calculus I/C1.4. Giới hạn 1mũ(oo).md",
+    "UET-selfstudy/Calculus I/Pics/Pasted image 20261116220236.png",
+    "UET-selfstudy/Calculus I/Pics/Pasted image 20261116215726.png",
+    "UET-selfstudy/Calculus I/Pics/Pasted image 20261112174334.png",
+    "UET-selfstudy/Calculus I/Pics/Pasted image 20261116220336.png",
+    "UET-selfstudy/Linear Algebra for Engineering/Pics/Pasted image 20261110214901.png",
     "Pasted image 20261113002601.png",
     "Pasted image 20261113002546.png",
-    "UET-selfstudy/Calculus I/Pics/Pasted image 20261112174334.png",
+    "UET-selfstudy/Calculus I/C1.5. Hàm số liên tục và điểm gián đoạn.md",
+    "UET-selfstudy/Calculus I/C2.1. Đạo hàm.md",
+    "Untitled.gnote",
+    "Untitled 1.gnote",
+    "1. Lý thuyết số.md",
+    "0.4. NOTE - Tim nhanh ma tran nghich dao.md",
+    "AnotherLife/myselfnfuture.md",
+    "SomeExtraKnowledge/Vim For Noobs.md",
     "Algo",
     "UET-selfstudy/Calculus I/C2.2. Định lí các hàm khả vi.md",
-    "AnotherLife/myselfnfuture.md",
     "AnotherLife",
     "New folder",
     "UET-selfstudy/Calculus I/Pics/Pasted image 20261112174329.png",
     "UET-selfstudy/Calculus I/Pics/Pasted image 20261112174325.png",
     "UET-selfstudy/Calculus I/Pics/Pasted image 20261112174317.png",
-    "UET-selfstudy/Calculus I/Pics/Pasted image 20261112173922.png",
-    "UET-selfstudy/Calculus I/Pics/Pasted image 20261112164708.png",
-    "UET-selfstudy/Calculus I/Pics/Pasted image 20261112172227.png",
-    "UET-selfstudy/Calculus I/Pics/Pasted image 20261112172012.png",
-    "UET-selfstudy/Calculus I/C2.1. Đạo hàm.md",
-    "UET-selfstudy/Calculus I/C1.3. Vô cùng bé, vô cùng lớn.md",
-    "UET-selfstudy/Calculus I/C1.1. Hàm số một biến và C1.2. dãy số.md",
     "UET-selfstudy/Linear Algebra for Engineering/Pics",
     "UET-selfstudy/Linear Algebra for Engineering/New folder",
     "UET-selfstudy/Calculus I/Pics",
     "UET-selfstudy/Calculus I/New folder",
     "UET-selfstudy/Calculus I/0.1. NOTE - Phân biệt ánh xạ.md",
-    "0.4. NOTE - Tim nhanh ma tran nghich dao.md",
     "UET-selfstudy/NOTE/5 - 11 Cal.md",
     "UET-selfstudy/NOTE/23-10 LA.md",
     "UET-selfstudy/Linear Algebra for Engineering/C2.5. Hệ phương trình tuyến tính.md",
@@ -252,13 +234,8 @@
     "UET-selfstudy/Linear Algebra for Engineering/C1.2. Số phức dạng lượng giác.md",
     "SomeExtraKnowledge/Computer Networks.md",
     "SomeExtraKnowledge",
-    "UET-selfstudy/Linear Algebra for Engineering/Untitled.gnote",
     "UET-selfstudy/Linear Algebra for Engineering/C1.1. Số phức dạng chính tắc.md",
-    "Untitled.gnote",
-    "UET-selfstudy/Calculus I/C1.5. Hàm số liên tục và điểm gián đoạn.md",
-    "UET-selfstudy/Calculus I/C1.4. Giới hạn 1mũ(oo).md",
     "LMS Canvas UET.md",
-    "SHCD UET.md",
-    "UET-selfstudy/C1.4. Giới hạn 1mũ(oo).md"
+    "SHCD UET.md"
   ]
 }
